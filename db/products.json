@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Sapiens: A Brief History of Humankind",
+    "price": 98.00,
+    "stock": 42
+  },
+  {
+    "id": 2,
+    "name": "Harry Potter and the Philosopher's Stone",
+    "price": 75.50,
+    "stock": 120
+  },
+  {
+    "id": 3,
+    "name": "The Lord of the Rings: The Fellowship of the Ring",
+    "price": 110.00,
+    "stock": 8
+  },
+  {
+    "id": 4,
+    "name": "1984",
+    "price": 65.00,
+    "stock": 55
+  },
+  {
+    "id": 5,
+    "name": "The Kite Runner",
+    "price": 82.00,
+    "stock": 34
+  },
+  {
+    "id": 6,
+    "name": "To Kill a Mockingbird",
+    "price": 78.90,
+    "stock": 21
+  },
+  {
+    "id": 7,
+    "name": "The Alchemist",
+    "price": 60.00,
+    "stock": 80
+  },
+  {
+    "id": 8,
+    "name": "Dune",
+    "price": 105.00,
+    "stock": 27
+  },
+  {
+    "id": 9,
+    "name": "Atlas Shrugged",
+    "price": 95.00,
+    "stock": 12
+  },
+  {
+    "id": 10,
+    "name": "The Great Gatsby",
+    "price": 89.90,
+    "stock": 15
+  }
+]

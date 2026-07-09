@@ -15,7 +15,7 @@ information of products and costumers is being held in a json file
 
 endpoints  divided by files under routes directory
 
-file basic_clint_interaction.js
+file basic_clint_interaction.js prefix Route "/clint"
 
 GET "/"  return opening message
 GET "/health" return a message that the server is OK
@@ -23,14 +23,14 @@ GET "/products"  return list of all products sorted (see details in filter)
 GET "account/balance"  show a clint balance 
 GET "/order" return list of customer history
 
-file cartRoutes.js
+file cartRoutes.js prefix Route "/cart"
 
 GET "/cart" return cart of customer by costumerID
 POST "cart/item" adding an item from customer cart
 DELETE "/cart/item/:productID" removed a product from a cart
 POST "/order/checkout" add a new order to the file and checking out of the system
 
-file products.js
+file products.js prefix Route "/products"
 
 filter routs (under products routes)
 GET "products/filter/?inStoke=True" return all products still in stoke

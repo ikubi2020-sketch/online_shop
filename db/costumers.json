@@ -1,0 +1,20 @@
+[
+  {
+    "customerId": "cust_1001",
+    "balance": 250.00,
+    "cart": [],
+    "createdAt": "2026-01-10T14:30:00Z"
+  },
+  {
+    "customerId": "cust_1002",
+    "balance": 1205.50,
+    "cart": [],
+    "createdAt": "2026-02-15T09:15:22Z"
+  },
+  {
+    "customerId": "cust_1003",
+    "balance": 45.00,
+    "cart": [],
+    "createdAt": "2026-03-01T18:45:10Z"
+  }
+]
