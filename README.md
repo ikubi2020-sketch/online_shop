@@ -19,7 +19,6 @@ file basic_clint_interaction.js prefix Route "/clint"
 
 GET "/"  return opening message
 GET "/health" return a message that the server is OK
-GET "/products"  return list of all products sorted (see details in filter)
 GET "account/balance"  show a clint balance 
 GET "/order" return list of customer history
 
