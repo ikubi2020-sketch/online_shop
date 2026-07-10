@@ -17,6 +17,9 @@ router.get("/account/balance/:id", async (req, res) => {
     res.status(result.status).json({"result" : result.result})
 });
 
-// GET "/order" return list of custo
+router.get("/orders/:id",async (req, res)=>{
+    const result = await dbService.getOrders(req.params.id)
+    res.status(result.status).json({"result" : result.result})
+});
 
 export default router
