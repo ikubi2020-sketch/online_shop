@@ -37,4 +37,27 @@ async function getOrders(idParam) {
     }
 };
 
-export default { getBalance,  getOrders }
+async function isInsStoke(query) {
+    const products = await utils.getFile("products")
+    console.log(query);
+    try {
+        if (query === true) {
+            console.log(query);
+            const inStockProducts = await utils.trueInStock()
+            console.log(inStockProducts);    
+            console.log(inStockProducts)
+            return { "status": 200, "result": inStockProducts }
+        }
+        if (query === false) {
+            const notInStockProducts = await utils.falseInStock()
+            return { "status": 200, "result": notInStockProducts }
+        }
+        else return { "status": 400, "result": "must be bool value" }
+    } catch (error) {
+        console.log(error)
+        return { "status": 400, "result": error }
+    }
+};
+
+
+export default { getBalance, getOrders, isInsStoke }

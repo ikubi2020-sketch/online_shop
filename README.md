@@ -32,7 +32,8 @@ POST "/order/checkout" add a new order to the file and checking out of the syste
 file products.js prefix Route "/products"
 
 filter routs (under products routes)
-GET "products/filter/?inStoke=True" return all products still in stoke
+
+GET "products/filter/?inStoke=True" return all products still in stoke or not based on param True or False
 GET "products/filter/?maxPrice=50" return all products with a cost lower then the filter
 GET "products/filter/?search=hobbit" return product by name 
 

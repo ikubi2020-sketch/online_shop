@@ -13,5 +13,19 @@ async function getFile(fileName) {
 };
 
 
+async function trueInStock (){
+        const products = await getFile("products")
+        console.log(products);
+        const existingProducts = products.filter(product => product.stock >= 0)
+        return existingProducts
+}
 
-export default {getFile}
+
+async function falseInStock (){
+        const products = await getFile("products")
+        const nonExistingProducts = products.filter(product => product.stock <= 0)
+        return nonExistingProducts
+}
+
+
+export default {getFile, trueInStock, falseInStock}
